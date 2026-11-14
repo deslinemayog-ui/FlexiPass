@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "1002346445735",
+    "project_id": "wefinancegroup-2d001",
+    "storage_bucket": "wefinancegroup-2d001.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1002346445735:android:3000da0573197651ebd482",
+        "android_client_info": {
+          "package_name": "com.empiredigitalsmain.FlexiPass"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1002346445735-92ss1q48q1o1c9ifha0kf0pc7lktm9ks.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.empiredigitalsmain.FlexiPass",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "1002346445735-tqr4g5qm4hqkit7dg4fg6j4hr6652anp.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.empiredigitalsmain.FlexiPass",
+            "certificate_hash": "235ff24c7d0fa6341956514290a41f06649285a1"
+          }
+        },
+        {
+          "client_id": "1002346445735-h4m5ldlpfi3jqio4ovcgovc9nob61ioc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDYBTP93BRQp7vT_9tfuOxU--YEgUpJBbI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1002346445735-h4m5ldlpfi3jqio4ovcgovc9nob61ioc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
